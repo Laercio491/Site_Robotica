@@ -27,6 +27,14 @@ body {
     text-align: center;
     padding: 12px;
 }
+.titulo-conteudos h1 {
+    font-family: "Dela Gothic One", Arial, sans-serif;
+    font-size: clamp(28px, 5vw, 80px);
+    font-weight: 400;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    margin: 0;
+}
 
 .conteudos-container {
     flex: 1;
@@ -224,7 +232,24 @@ body {
 }
 
 footer {
-    flex-shrink: 0;
+    padding: 25px 30px !important;
+    margin: 0 !important;
+    min-height: auto !important;
+}
+
+footer p {
+    margin: 2px 0 !important;
+    font-size: 15px;
+}
+
+footer img {
+    width: 75px;
+    height: 75px;
+}
+
+.instagram-link {
+    padding: 8px 12px !important;
+    font-size: 16px !important;
 }
 
 
@@ -234,7 +259,8 @@ footer {
     }
 
     .titulo-conteudos h1 {
-        font-size: clamp(30px, 8vw, 50px);
+        font-size: clamp(24px, 7vw, 32px);
+        letter-spacing: 2px;
     }
 
     .conteudos-container {
